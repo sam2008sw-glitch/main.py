@@ -11,4 +11,4 @@ games = data.get_games()
 
 
 print(games)
-print("Antal spel:", len(games))
+print("Antal spel:", len(games)) 
