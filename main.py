@@ -1,6 +1,14 @@
-games = ["Minecraft", "Robloc", "fifa", "sims",]
+import data 
+
+temperaturs = data.get_temperaturs()
+
+print(temperaturs)
+
+cities = data.get_cities()
+print(cities)
+
+games = data.get_games()
 
 
-print(games[0])
-print(games[2])
-print(games[-2])
+print(games)
+print("Antal spel:", len(games))
