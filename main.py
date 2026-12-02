@@ -1,14 +1,7 @@
-import data 
+numbers = [10,20,30]
+print(numbers)
+numbers.append(40)
+print(numbers)
 
-temperaturs = data.get_temperaturs()
-
-print(temperaturs)
-
-cities = data.get_cities()
-print(cities)
-
-games = data.get_games()
-
-
-print(games)
-print("Antal spel:", len(games)) 
+numbers.insert(1, 15)
+print(numbers)
