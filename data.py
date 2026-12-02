@@ -1,10 +1,5 @@
-import random
-def get_player():
- players = ["player 1", "player 2", "player 3", "player 3", "player 4", "player 5",]
- random.shuffle(players)
- return players
- 
+import numpy
 
-PlayOrder = ["player 1", "player 2", "player 3", "player 3", "player 4", "player 5",]
-random.shuffle(PlayOrder)
-print("detta är vem som börjar:", PlayOrder)
+def get_bigdata():
+    x = numpy.random.uniform(0.0, 5.0, 250)
+    return x.tolist()
