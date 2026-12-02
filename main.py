@@ -1,13 +1,19 @@
-names = ["erik", "peter", "sara", "ahmed",]
-print(names)
-names.remove("peter")
-print(names)
-removed_name = names.pop(1)
-
-print("bortagett namn:", removed_name)
-print("kvar i listan:", names)
-
 import data
 
-shopping_list = data.get_shopping_list()
-print("inköpinglista:", shopping_list) 
+ages = data.get_age()
+
+print("Alla ålder:")
+
+for age in ages:
+    print(age)
+
+print("Alla ålder gånger 2:")
+
+for age in ages:
+    print(age *2)
+
+print("age över 35")
+
+for age in ages:
+    if age > 35:
+        print(age)
