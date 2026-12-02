@@ -1,7 +1,5 @@
-numbers = [10,20,30]
-print(numbers)
-numbers.append(40)
-print(numbers)
+import data
 
-numbers.insert(1, 15)
-print(numbers) 
+shopping_list = data.get_shopping_list()
+
+print(shopping_list)
