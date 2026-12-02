@@ -10,4 +10,4 @@ print("kvar i listan:", names)
 import data
 
 shopping_list = data.get_shopping_list()
-print("inköpinglista:", shopping_list)
+print("inköpinglista:", shopping_list) 
