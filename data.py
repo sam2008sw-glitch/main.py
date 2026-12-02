@@ -1,10 +1,9 @@
+def collect_points():
+    points = []
+    for i in range(10):
+        results = input(f"skriv in poängerna{i +1} av 10,")
+        points.append(points)
 
-temperaturs = [20,30,40,50,60]
-sorted_values =  sorted (temperaturs)
-print("sorted lista:", sorted_values)
-print("ursprunglig lista:", temperaturs)
-average = sum(temperaturs) / len(temperaturs)
-print("medelvärde",average)
-thislist = [20,30,40,50,60]
-thislist.sort(reverse = True)
-print("reversed",thislist)
+print("du skrev in:")
+for points in collect_points():
+    print("points")
